@@ -16,7 +16,7 @@
 
 # Reconstructing the $\Xi_c^+$ Charmed Baryon in Three Decay Channels at Belle II
 
-**EPIC 2026** (*Exploring Particle Physics Integrated with Computing*) · Monte Carlo analysis pipeline · Boosted Decision Trees
+**EPIC 2026** (*Exploring Particle Physics Integrated with Computing*) · Monte Carlo analysis pipeline · Boosted Decision Trees using XG Boost
 
 <p>
   <a href="https://doi.org/10.5281/zenodo.21422334"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21422334.svg" alt="DOI 10.5281/zenodo.21422334"/></a>
