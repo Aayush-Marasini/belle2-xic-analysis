@@ -252,6 +252,7 @@ Scan the BDT output for max $S/\sqrt{S+B}$ to fix the working point. Report puri
 ```text
 belle2-xic-analysis/
 ├── README.md                          ← you are here
+├── EPIC_2026_XiC_BelleII_Poster.jpg    ← final EPIC 2026 workshop poster
 ├── docs/assets/                       ← logos for documentation
 ├── checkMCParticle.py                 ← MC particle sanity helper
 ├── EPIC_2026Workshop_FBDT.ipynb       ← shared / reference BDT notebook
@@ -269,7 +270,6 @@ belle2-xic-analysis/
 │   └── EPIC_2026Workshop_FBDT.ipynb
 │
 └── poster/
-    ├── EPIC_2026_XiC_BelleII_Poster.jpg  ← final workshop poster
     ├── analysis/                      ← channel_*.pkl + combine_figure.py
     ├── figures/
     │   ├── mass_spectra/              ← before/after BDT mass plots
@@ -409,17 +409,17 @@ Mass spectra **before / after** the channel-specific BDT working point are in `p
 
 ## 11. Poster & figures
 
-**Workshop poster:** [**View full poster (JPG)**](poster/EPIC_2026_XiC_BelleII_Poster.jpg)
+**Workshop poster:** [**View full poster (JPG)**](EPIC_2026_XiC_BelleII_Poster.jpg)
 
 <p align="center">
-  <a href="poster/EPIC_2026_XiC_BelleII_Poster.jpg">
-    <img src="poster/EPIC_2026_XiC_BelleII_Poster.jpg" alt="EPIC 2026 poster: Reconstructing the Xi_c+ Charmed Baryon in Three Decay Channels at Belle II" width="900"/>
+  <a href="EPIC_2026_XiC_BelleII_Poster.jpg">
+    <img src="EPIC_2026_XiC_BelleII_Poster.jpg" alt="EPIC 2026 poster: Reconstructing the Xi_c+ Charmed Baryon in Three Decay Channels at Belle II" width="900"/>
   </a>
 </p>
 
 | Path | Contents |
 |------|----------|
-| [`poster/EPIC_2026_XiC_BelleII_Poster.jpg`](poster/EPIC_2026_XiC_BelleII_Poster.jpg) | Final EPIC 2026 workshop poster (rendered) |
+| [`EPIC_2026_XiC_BelleII_Poster.jpg`](EPIC_2026_XiC_BelleII_Poster.jpg) | Final EPIC 2026 workshop poster (rendered) |
 | `poster/latex/main.tex` | Full EPIC 2026 beamerposter source (120 × 90 cm) |
 | `poster/latex/*.png` | Logos + figures embedded by the TeX |
 | `poster/figures/` | Organised analysis plots (mass, FoM, summary) |
