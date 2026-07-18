@@ -1,0 +1,348 @@
+\documentclass[final,25pt]{beamer}
+
+% ============================================================
+%  Xi_c+ THREE-CHANNEL POSTER  --  EPIC 2026 Workshop
+%  120 x 90 cm landscape
+% ============================================================
+
+\usepackage[size=custom,width=120,height=90,scale=1.0]{beamerposter}
+\usetheme{default}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+% ---------- Palette ----------
+\definecolor{navy}{RGB}{18,42,78}       
+\definecolor{steel}{RGB}{46,98,158}     
+\definecolor{gold}{RGB}{212,175,55}     
+\definecolor{paper}{RGB}{253,252,249}   
+\definecolor{ink}{RGB}{38,42,52}        
+\definecolor{mist}{RGB}{234,239,245}    
+
+\setbeamercolor{background canvas}{bg=mist}
+\setbeamercolor{headline}{fg=white,bg=navy}
+\setbeamertemplate{navigation symbols}{}
+
+% ---------- Rounded block ----------
+\newtcolorbox{pblock}[1]{%
+  enhanced,
+  colback=paper,
+  colframe=navy,
+  coltitle=white,
+  colbacktitle=navy,
+  title={\strut #1},
+  fonttitle=\large\bfseries,
+  fontupper=\color{ink},
+  arc=9mm, outer arc=9mm,
+  boxrule=0mm, titlerule=0mm,
+  left=8mm, right=8mm, top=6mm, bottom=6mm,
+  toptitle=4mm, bottomtitle=4mm,
+  drop fuzzy shadow={black!28},
+  before skip=17mm, after skip=17mm, % PERFECTED GLOBAL SPACING
+  width=\linewidth,
+}
+
+% ---------- Header ----------
+\setbeamertemplate{headline}{
+  \begin{beamercolorbox}[wd=\paperwidth]{headline}
+    \vspace{1.5cm} 
+    \begin{columns}[c]
+      % LEFT: University Logos (Forced to exact same size to prevent wrapping)
+      \begin{column}{0.20\paperwidth}
+        \centering
+        \tcbox[colback=white, colframe=white, boxrule=0pt, arc=2mm, boxsep=0pt, left=1mm, right=1mm, top=1mm, bottom=1mm]{%
+          \begin{minipage}[c][4.5cm][c]{8.5cm}
+            \centering
+            \includegraphics[width=8cm, height=4cm, keepaspectratio]{usm_logo.png}
+          \end{minipage}%
+        }\hspace{0.3cm}%
+        \tcbox[colback=white, colframe=white, boxrule=0pt, arc=2mm, boxsep=0pt, left=1mm, right=1mm, top=1mm, bottom=1mm]{%
+          \begin{minipage}[c][4.5cm][c]{8.5cm}
+            \centering
+            \includegraphics[width=8cm, height=4cm, keepaspectratio]{olemiss_logo.png}
+          \end{minipage}%
+        }
+      \end{column}
+      
+      % CENTER: Title and Authors
+      \begin{column}{0.62\paperwidth}
+        \centering
+        {\Huge\bfseries Reconstructing the $\Xi_c^+$ Charmed Baryon\\[0.25cm]
+         in Three Decay Channels at Belle II\par}
+        \vspace{0.45cm}
+        {\large Aayush Marasini$^{1}$ \quad Rajeev Shrestha$^{1}$ \quad Sanskar Lamsal$^{1}$ \quad Sushil Bhattarai$^{1}$\par}
+        \vspace{0.15cm}
+        {\large\itshape Advisor: Dr.\ Jake Bennett$^{2}$\par}
+        \vspace{0.15cm}
+        {\normalsize\itshape $^{1}$University of Southern Mississippi \quad $\cdot$ \quad $^{2}$University of Mississippi\par}
+      \end{column}
+      
+      % RIGHT: EPIC Logo
+      \begin{column}{0.18\paperwidth}
+        \centering
+        \includegraphics[width=0.65\linewidth]{LOGO.png}
+      \end{column}
+    \end{columns}
+    \vspace{1cm}
+  \end{beamercolorbox}%
+  \par\vspace{-0.05cm}%
+  \makebox[\paperwidth]{\color{gold}\rule{\paperwidth}{0.32cm}}%
+  \par\vspace{0.6cm}
+}
+
+% ---------- Footer ----------
+\setbeamertemplate{footline}{
+  \makebox[\paperwidth]{\color{gold}\rule{\paperwidth}{0.32cm}}%
+  \par\vspace{-0.05cm}%
+  \begin{beamercolorbox}[wd=\paperwidth,sep=0.8cm]{headline}
+    \centering
+    {\large \quad  \quad \textbf{Belle II:} belle2.org\par}
+  \end{beamercolorbox}
+}
+
+% ---------- Column width ----------
+\newlength{\colw}
+\setlength{\colw}{0.31\paperwidth}
+
+% ---------- Caption helper ----------
+\newcommand{\pcap}[1]{{\small\itshape\textcolor{ink!75}{#1}}}
+
+\begin{document}
+
+\begin{frame}[T] 
+\begin{columns}[T]
+
+%% ================= LEFT COLUMN =================
+\begin{column}{\colw}
+    
+  \begin{pblock}{Introduction}
+    The $\Xi_c^+$ is a baryon made of a charm, a strange, and an up quark.
+    When the charm quark decays, the most common outcomes leave a strange
+    hadron behind. Final states \emph{without} one, such as $p\,K^-K^+$, are
+    \textbf{\textcolor{steel}{Cabibbo-suppressed}}: they happen far more
+    rarely, which makes them sensitive tests of how charmed baryons decay.
+    \\[0.35cm]
+    The resonant part of $p\,K^-K^+$, namely $\Xi_c^+ \to p\,\phi$ with
+    $\phi \to K^+K^-$, was first observed by LHCb in 2019, but has
+    \textbf{never been seen at an $e^+e^-$ collider}. Belle II's clean
+    collision environment and strong particle identification make it well
+    suited to these measurements.
+  \end{pblock}
+
+  \begin{pblock}{The Three Channels}
+    We reconstruct the $\Xi_c^+$ in three decay modes:
+    \vspace{0.2cm}
+    \begin{itemize}
+      \item[\textcolor{gold}{\textbf{1}}] $\Xi_c^+ \rightarrow p\,\pi^-\pi^+$
+      \vspace{0.2cm}
+      \item[\textcolor{gold}{\textbf{2}}] $\Xi_c^+ \rightarrow p\,K^-K^+$
+      \vspace{0.2cm}
+      \item[\textcolor{gold}{\textbf{3}}] $\Xi_c^+ \rightarrow \Sigma^+\pi^-K^+$,
+            \; where $\Sigma^+\!\rightarrow p\,\pi^0$, \;
+            $\pi^0\!\rightarrow\gamma\gamma$
+    \end{itemize}
+    \vspace{0.2cm}
+  \end{pblock}
+
+  \begin{pblock}{Method}
+    Every channel follows the same pipeline. We simulate the collisions from
+    first principles, rebuild $\Xi_c^+$ candidates out of what the detector
+    would have seen, and then separate signal from background \emph{two ways}
+    --- first the traditional way, cutting on one variable at a time, then
+    with a classifier that weighs every variable at once.
+    \\[0.6cm]
+
+    \centering
+    \begin{tikzpicture}[
+      stage/.style = {rectangle, rounded corners=3mm,
+                      draw=navy, line width=1.2pt, fill=white,
+                      text width=26cm, inner sep=4mm, align=left,
+                      font=\small},
+      mlstage/.style = {stage, draw=steel, line width=1.6pt, fill=gold!8},
+      num/.style   = {circle, fill=gold, draw=navy, line width=1.2pt,
+                      minimum size=1.3cm, inner sep=0pt,
+                      font=\small\bfseries, text=navy},
+      arr/.style   = {-{Stealth[length=4mm, width=3mm]},
+                      draw=steel, line width=2pt}
+    ]
+
+    \node[stage] (s1) {\textbf{\textcolor{navy}{GENERATE}}\\
+      KKMC and PYTHIA collide $e^+e^-$ at $\sqrt{s}=10.58$~GeV, producing
+      $c\bar{c}$ quark pairs ($\sigma \approx 1.33$~nb). EvtGen forces every
+      $\Xi_c^+$ into our decay mode. Thousands of jobs on HTCondor.};
+
+    \node[stage, below=1.0cm of s1] (s2) {\textbf{\textcolor{navy}{SIMULATE}}\\
+      Geant4 pushes every particle through the full Belle~II detector and L1
+      trigger, producing realistic hits (basf2 release-08-03-01).};
+
+    \node[stage, below=1.0cm of s2] (s3) {\textbf{\textcolor{navy}{RECONSTRUCT}}\\
+      Combine tracks ($p$, $\pi$, $K$) and photon clusters back into $\Xi_c^+$
+      candidates. Require $2.3 < M < 2.65$~GeV/$c^2$ and
+      $p^*(\Xi_c^+) > 2.0$~GeV/$c$, which rejects charm born in $B$ decays.
+      MC truth matching labels each candidate signal or background.};
+
+    \node[stage, below=1.0cm of s3] (s4) {\textbf{\textcolor{navy}{CUT-BASED SELECTION}}\\
+      Scan one variable at a time --- proton ID, kaon ID, $\Sigma^+$ mass,
+      momentum --- and keep the cut that maximises $S/\sqrt{S+B}$.
+      This is the traditional baseline.};
+
+    \node[mlstage, below=1.0cm of s4] (s5) {\textbf{\textcolor{steel}{CLASSIFY (BDT)}}\\
+      XGBoost weighs \emph{all} PID and kinematic variables together. Mass and
+      MC-truth variables are excluded so the classifier cannot sculpt the
+      distribution we want to measure. 80/20 train/test split.};
+
+    \node[mlstage, below=1.0cm of s5] (s6) {\textbf{\textcolor{steel}{OPTIMISE \& EVALUATE}}\\
+      Scan the BDT output for the maximum of $S/\sqrt{S+B}$ to fix the working
+      point. Quote purity, efficiency and AUC on the held-out test set.};
+
+    \draw[arr] (s1) -- (s2);
+    \draw[arr] (s2) -- (s3);
+    \draw[arr] (s3) -- (s4);
+    \draw[arr] (s4) -- (s5);
+    \draw[arr] (s5) -- (s6);
+
+    \node[num] at ([xshift=-8mm]s1.west) {1};
+    \node[num] at ([xshift=-8mm]s2.west) {2};
+    \node[num] at ([xshift=-8mm]s3.west) {3};
+    \node[num] at ([xshift=-8mm]s4.west) {4};
+    \node[num] at ([xshift=-8mm]s5.west) {5};
+    \node[num] at ([xshift=-8mm]s6.west) {6};
+
+    \end{tikzpicture}
+    \\[0.6cm]
+    \pcap{Analysis pipeline, identical for all three decay channels. Steps
+    \textbf{5--6} (shaded) are the machine-learning path we compare against
+    step \textbf{4}. Working points from the $S/\sqrt{S+B}$ scan:
+    \textcolor{steel}{\textbf{0.26}} ($p\pi\pi$),
+    \textcolor{steel}{\textbf{0.31}} ($pKK$),
+    \textcolor{steel}{\textbf{0.24}} ($\Sigma\pi K$).}
+  \end{pblock}
+\end{column}
+
+%% ================= MIDDLE COLUMN =================
+\begin{column}{\colw}
+
+  \begin{pblock}{Channel 1: $\Xi_c^+ \rightarrow p\,\pi^-\pi^+$}
+    The simplest mode --- three charged tracks straight from the $\Xi_c^+$
+    vertex.
+    \\[0.8cm] 
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{pipik_before.png} 
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{pipik_after.png} 
+    \end{minipage}
+    \\[0.8cm] 
+    \centering
+    \pcap{Before (left) and after (right) the BDT cut at 0.26.}
+  \end{pblock}
+
+  \begin{pblock}{Channel 2: $\Xi_c^+ \rightarrow p\,K^-K^+$}
+    Doubly Cabibbo-suppressed. Two daughters are kaons, so kaon/pion/proton
+    separation drives everything.
+    \\[0.8cm] 
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{pkk_before.png} 
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{pkk_final.png} 
+    \end{minipage}
+    \\[0.8cm] 
+    \centering
+    \pcap{Before (left) and after (right) the BDT cut at 0.31.}
+  \end{pblock}
+
+  \begin{pblock}{Channel 3: $\Xi_c^+ \rightarrow \Sigma^+\pi^-K^+$}
+    The hardest mode --- a $\pi^0$ rebuilt from two photons and a long-lived
+    intermediate $\Sigma^+$.
+    \\[0.8cm] 
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{epic_before.png} 
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=19cm, keepaspectratio]{epic_after.png} 
+    \end{minipage}
+    \\[0.8cm] 
+    \centering
+    \pcap{Before (left) and after (right) the BDT cut at 0.24.}
+  \end{pblock}
+
+\end{column}
+
+%% ================= RIGHT COLUMN =================
+\begin{column}{\colw}
+
+  \begin{pblock}{Classifier Performance}
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=15.5cm, keepaspectratio]{FIG_roc_overlay.png}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\linewidth}
+      \includegraphics[width=\linewidth, height=15.5cm, keepaspectratio]{FIG_feature_importance.png}
+    \end{minipage}
+    \\[0.6cm]
+    \centering
+    \pcap{Left: ROC curves, all three channels (test set).
+    Right: relative feature importance by channel.}
+    \\[0.6cm]
+    \raggedright
+    {\small \textbf{\textcolor{steel}{AUC}} is the probability that a random
+    signal event scores higher than a random background event.
+    0.5 is a coin flip; 1.0 is perfect separation.}
+  \end{pblock}
+
+  \begin{pblock}{Cut-Based vs.\ BDT}
+\centering
+\vspace{0.6cm}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{l c c c c c c}
+\toprule
+& \multicolumn{2}{c}{\textbf{Before}} & \multicolumn{2}{c}{\textbf{Cut-based}} & \multicolumn{2}{c}{\textbf{BDT}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+\textbf{Channel} & Signal & Background & Signal & Background & Signal & Background \\
+\midrule
+$p\,\pi^-\pi^+$  & 59908 & 292850 & 55945 & 73422 & 50839 & 45610 \\
+$p\,K^-K^+$      & 58458 & 415016 & 54008 & 99109 & 46783 & 27340 \\
+$\Sigma^+\pi^-K^+$ & 27928 & 8128175 & 10834 & 20097 & 16561 & 19750 \\
+\bottomrule
+\end{tabular}
+\\[0.6cm]
+\pcap{Signal and background particle counts before selection, after cut-based selection, and after BDT selection.}
+\end{pblock}
+
+  \begin{pblock}{Conclusions}
+    We validated an end-to-end analysis pipeline from generation,
+    reconstruction, selection to evaluation  by reconstructing the $\Xi_c^+$
+    across three independent decay channels in simulated Belle~II data. A BDT
+    combining particle identification and kinematic variables outperforms
+    traditional single-variable cuts in every channel tested.
+    \\[0.45cm]
+    \textbf{\textcolor{steel}{Limitations:}} The $\Xi_c^+$ is forced to decay
+    with a 100\% branching fraction, so the reported purity is relative to
+    this sample rather than physical reality. The phase-space decay model omits the
+    $\phi \to K^+K^-$ resonance --- precisely where the true signal is
+    expected to appear.
+    \\[0.45cm]
+    \textbf{\textcolor{steel}{Future Work:}} We plan to apply this methodology to
+    recorded Belle~II collision data to extract branching fractions relative
+    to a Cabibbo-favored reference mode.
+  \end{pblock}
+
+  \begin{pblock}{Acknowledgments \& References}
+    {\small
+    \textbf{Tools:} basf2, XGBoost, KKMC/EvtGen/PYTHIA, HTCondor.\\[0.35cm]
+    \textbf{Thanks:} The Belle~II collaboration for software access, and
+    Dr.\ Jake Bennett and the entire EPIC team for guidance throughout.\\[0.35cm]
+    \textbf{Ref:} LHCb Collab., \textit{First observation of
+    $\Xi_c^+ \to p\phi$}, JHEP (2019); belle2.org
+    }
+  \end{pblock}
+
+\end{column}
+
+\end{columns}
+\end{frame}
+\end{document}
