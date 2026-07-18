@@ -269,6 +269,7 @@ belle2-xic-analysis/
 │   └── EPIC_2026Workshop_FBDT.ipynb
 │
 └── poster/
+    ├── EPIC_2026_XiC_BelleII_Poster.jpg  ← final workshop poster
     ├── analysis/                      ← channel_*.pkl + combine_figure.py
     ├── figures/
     │   ├── mass_spectra/              ← before/after BDT mass plots
