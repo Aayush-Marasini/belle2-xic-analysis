@@ -5,8 +5,6 @@
   &nbsp;&nbsp;
   <img src="docs/assets/olemiss_full_logo.svg" alt="University of Mississippi" height="72"/>
   &nbsp;&nbsp;
-  <img src="docs/assets/olemiss_athletic_logo.png" alt="Ole Miss" height="64"/>
-  &nbsp;&nbsp;
   <img src="docs/assets/epic_logo.png" alt="EPIC — Exploring Particle Physics Integrated with Computing" height="72"/>
   &nbsp;&nbsp;
   <img src="docs/assets/belle2_logo.png" alt="Belle II" height="56"/>
@@ -596,8 +594,6 @@ python3 combine_figure.py
 <img src="docs/assets/usm_logo.png" alt="USM" height="48"/>
 &nbsp;&nbsp;
 <img src="docs/assets/olemiss_full_logo.svg" alt="University of Mississippi" height="48"/>
-&nbsp;&nbsp;
-<img src="docs/assets/olemiss_athletic_logo.png" alt="Ole Miss" height="44"/>
 
 <br/><br/>
 
@@ -609,10 +605,8 @@ python3 combine_figure.py
 <sub>
 Logos: Belle II / KEK / SuperKEKB from <a href="https://belle2.org">belle2.org</a>;
 EPIC workshop mark from project branding (*Exploring Particle Physics Integrated with Computing*);
-University of Mississippi full wordmark and athletic mark from
-<a href="https://commons.wikimedia.org/wiki/File:University_of_Mississippi_Full_Logo.svg">Wikimedia Commons</a>
-and
-<a href="https://commons.wikimedia.org/wiki/File:Ole-miss_logo_from_NCAA.svg">NCAA / Wikimedia</a>;
+University of Mississippi wordmark from
+<a href="https://commons.wikimedia.org/wiki/File:University_of_Mississippi_Full_Logo.svg">Wikimedia Commons</a>;
 USM mark from the project poster; Python / Jupyter / NumPy / Matplotlib / scikit-learn / LaTeX from public logo sources;
 XGBoost / ROOT / Geant4 / HTCondor marks via project GitHub avatars or public CDN.
 </sub>
