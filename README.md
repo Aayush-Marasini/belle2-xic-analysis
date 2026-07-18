@@ -408,8 +408,17 @@ Mass spectra **before / after** the channel-specific BDT working point are in `p
 
 ## 11. Poster & figures
 
+**Workshop poster:** [**View full poster (JPG)**](poster/EPIC_2026_XiC_BelleII_Poster.jpg)
+
+<p align="center">
+  <a href="poster/EPIC_2026_XiC_BelleII_Poster.jpg">
+    <img src="poster/EPIC_2026_XiC_BelleII_Poster.jpg" alt="EPIC 2026 poster: Reconstructing the Xi_c+ Charmed Baryon in Three Decay Channels at Belle II" width="900"/>
+  </a>
+</p>
+
 | Path | Contents |
 |------|----------|
+| [`poster/EPIC_2026_XiC_BelleII_Poster.jpg`](poster/EPIC_2026_XiC_BelleII_Poster.jpg) | Final EPIC 2026 workshop poster (rendered) |
 | `poster/latex/main.tex` | Full EPIC 2026 beamerposter source (120 × 90 cm) |
 | `poster/latex/*.png` | Logos + figures embedded by the TeX |
 | `poster/figures/` | Organised analysis plots (mass, FoM, summary) |
