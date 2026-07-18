@@ -1,0 +1,3 @@
+source /cmvfs/belle.cern.ch/tools/b2setup release-08-03-01
+basf2 pic_gen.py -n 1
+

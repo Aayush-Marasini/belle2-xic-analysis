@@ -1,0 +1,9 @@
+*.root
+*.mdst.root
+notes.txt
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.err
+*.out
+condor/

@@ -1,0 +1,10 @@
+# Xi_c+ -> p K+ K-
+
+Decay vpho
+1.000 c anti-c PYTHIA 91;
+End decay
+
+Decay Xi_c+
+1.0 p+ K- K+ PHSP;
+Enddecay
+
