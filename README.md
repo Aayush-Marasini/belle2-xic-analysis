@@ -39,17 +39,17 @@
 
 ## In plain words
 
-**What we are doing.**  
-We reconstruct a rare charmed particle — the $\Xi_c^+$ baryon — in **three different ways it can decay**, using simulated Belle II collision data. For each decay channel we generate events, run them through a full detector simulation, rebuild $\Xi_c^+$ candidates, and then try two strategies to separate real signal from junk background: traditional one-variable cuts, and a machine-learning classifier (a boosted decision tree).
+**What we did.**  
+We reconstructed a rare charmed particle — the $\Xi_c^+$ baryon — in **three different ways it can decay**, using simulated Belle II collision data. For each decay channel we generated events, ran them through a full detector simulation, rebuilt $\Xi_c^+$ candidates, and then compared two strategies to separate real signal from junk background: traditional one-variable cuts, and a machine-learning classifier (a boosted decision tree).
 
 **Our goal.**  
-Build and validate a complete, end-to-end analysis pipeline that works the same way for all three channels, show that the BDT beats cut-based selection, and prepare the method so it can later be applied to **real Belle II data** to measure how often these rare decays actually happen.
+We built and validated a complete, end-to-end analysis pipeline that works the same way for all three channels, showed that the BDT beats cut-based selection, and prepared the method so it can later be applied to **real Belle II data** to measure how often these rare decays actually happen.
 
 **A layman’s analogy.**  
 Imagine sorting a mountain of photos into “real fireworks” versus “camera flash glare.”  
 A traditional cut is like checking one rule at a time (*Is it bright enough? Is it the right colour?*).  
 A **boosted decision tree (BDT)** is like a trained reviewer who looks at **all** clues together and scores each photo.  
-Here the “fireworks” are rare $\Xi_c^+$ baryons; the “glare” is combinatorial background. We do this for **three different decay recipes**, then compare the single-rule method to the BDT.
+Here the “fireworks” are rare $\Xi_c^+$ baryons; the “glare” is combinatorial background. We did this for **three different decay recipes**, then compared the single-rule method to the BDT.
 
 ---
 
@@ -68,27 +68,6 @@ Here the “fireworks” are rare $\Xi_c^+$ baryons; the “glare” is combinat
 Authors match the EPIC 2026 workshop poster (`poster/latex/main.tex`) and the Zenodo dataset record.  
 GitHub: [@Aayush-Marasini](https://github.com/Aayush-Marasini) · [@eclipsu](https://github.com/eclipsu) · [@SansCaar](https://github.com/SansCaar) · [@sushilbhattarai45](https://github.com/sushilbhattarai45)
 
----
-
-## Cite this work
-
-**Dataset DOI:** [10.5281/zenodo.21422334](https://doi.org/10.5281/zenodo.21422334)  
-**Record:** [https://zenodo.org/records/21422334](https://zenodo.org/records/21422334)  
-**License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
-
-```bibtex
-@dataset{marasini_2026_xic_mc,
-  author       = {Marasini, Aayush and Shrestha, Rajeev and Lamsal, Sanskar and Bhattarai, Sushil},
-  title        = {{Simulated Monte Carlo Ntuples for Ξc+ → pπ−π+, pK−K+, and Σ+π−K+ at Belle II}},
-  year         = 2026,
-  publisher    = {Zenodo},
-  version      = {v1},
-  doi          = {10.5281/zenodo.21422334},
-  url          = {https://doi.org/10.5281/zenodo.21422334}
-}
-```
-
----
 
 ## Table of contents
 
