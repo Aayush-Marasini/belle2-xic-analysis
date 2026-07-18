@@ -33,40 +33,6 @@
   <img src="https://img.shields.io/badge/√s-10.58%20GeV-2E629E?style=for-the-badge" alt="CM energy"/>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/basf2-release--08--03--01-0B3D91?style=flat-square" alt="basf2"/>
-  <img src="https://img.shields.io/badge/XGBoost-BDT-FF6600?style=flat-square" alt="XGBoost"/>
-  <img src="https://img.shields.io/badge/scikit--learn-train%2Ftest-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/ROOT%20%2F%20mDST-io-3461A2?style=flat-square" alt="ROOT"/>
-  <img src="https://img.shields.io/badge/Geant4-detector%20sim-3D7A44?style=flat-square" alt="Geant4"/>
-  <img src="https://img.shields.io/badge/HTCondor-batch-1B4F72?style=flat-square" alt="HTCondor"/>
-  <img src="https://img.shields.io/badge/LaTeX-beamerposter-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
-  <img src="https://img.shields.io/badge/Data-3.3%20GB%20ROOT-8B0000?style=flat-square" alt="Data size"/>
-</p>
-
-<p>
-  <img src="docs/assets/python_logo.svg" alt="Python" height="36"/>
-  &nbsp;
-  <img src="docs/assets/jupyter_logo.svg" alt="Jupyter" height="36"/>
-  &nbsp;
-  <img src="docs/assets/numpy_logo.svg" alt="NumPy" height="36"/>
-  &nbsp;
-  <img src="docs/assets/matplotlib_logo.svg" alt="Matplotlib" height="36"/>
-  &nbsp;
-  <img src="docs/assets/scikitlearn_logo.svg" alt="scikit-learn" height="36"/>
-  &nbsp;
-  <img src="docs/assets/xgboost_logo.png" alt="XGBoost" height="36"/>
-  &nbsp;
-  <img src="docs/assets/root_cern_logo.png" alt="ROOT" height="36"/>
-  &nbsp;
-  <img src="docs/assets/geant4_logo.png" alt="Geant4" height="36"/>
-  &nbsp;
-  <img src="docs/assets/htcondor_logo.png" alt="HTCondor" height="36"/>
-  &nbsp;
-  <img src="docs/assets/latex_logo.svg" alt="LaTeX" height="28"/>
-</p>
-
 </div>
 
 ---
@@ -91,15 +57,16 @@ Here the “fireworks” are rare $\Xi_c^+$ baryons; the “glare” is combinat
 
 | Role | Name | Affiliation |
 |------|------|-------------|
-| Author | **Aayush Marasini**¹ | University of Southern Mississippi |
-| Author | **Rajeev Shrestha**¹ | University of Southern Mississippi |
-| Author | **Sanskar Lamsal**¹ | University of Southern Mississippi |
-| Author | **Sushil Bhattarai**¹ | University of Southern Mississippi |
+| Author | [**Aayush Marasini**](https://github.com/Aayush-Marasini)¹ | University of Southern Mississippi |
+| Author | [**Rajeev Shrestha**](https://github.com/eclipsu)¹ | University of Southern Mississippi |
+| Author | [**Sanskar Lamsal**](https://github.com/SansCaar)¹ | University of Southern Mississippi |
+| Author | [**Sushil Bhattarai**](https://github.com/sushilbhattarai45)¹ | University of Southern Mississippi |
 | Advisor | **Dr. Jake Bennett**² | University of Mississippi |
 
 ¹ University of Southern Mississippi · ² University of Mississippi  
 
-Authors match the EPIC 2026 workshop poster (`poster/latex/main.tex`) and the Zenodo dataset record.
+Authors match the EPIC 2026 workshop poster (`poster/latex/main.tex`) and the Zenodo dataset record.  
+GitHub: [@Aayush-Marasini](https://github.com/Aayush-Marasini) · [@eclipsu](https://github.com/eclipsu) · [@SansCaar](https://github.com/SansCaar) · [@sushilbhattarai45](https://github.com/sushilbhattarai45)
 
 ---
 
@@ -298,22 +265,6 @@ Scan the BDT output for max $S/\sqrt{S+B}$ to fix the working point. Report puri
 | ML | XGBoost + scikit-learn | BDT training, ROC/AUC, train/test split |
 | Visualisation | Matplotlib | Mass spectra, FoM scans, ROC, importances |
 | Poster | LaTeX `beamer` + `beamerposter` | 120 × 90 cm landscape poster |
-
-<p align="center">
-  <img src="docs/assets/python_logo.svg" height="28" alt="Python"/>
-  ·
-  <img src="docs/assets/jupyter_logo.svg" height="28" alt="Jupyter"/>
-  ·
-  <img src="docs/assets/xgboost_logo.png" height="28" alt="XGBoost"/>
-  ·
-  <img src="docs/assets/root_cern_logo.png" height="28" alt="ROOT"/>
-  ·
-  <img src="docs/assets/geant4_logo.png" height="28" alt="Geant4"/>
-  ·
-  <img src="docs/assets/htcondor_logo.png" height="28" alt="HTCondor"/>
-  ·
-  <img src="docs/assets/latex_logo.svg" height="22" alt="LaTeX"/>
-</p>
 
 ---
 
@@ -607,8 +558,7 @@ Logos: Belle II / KEK / SuperKEKB from <a href="https://belle2.org">belle2.org</
 EPIC workshop mark from project branding (*Exploring Particle Physics Integrated with Computing*);
 University of Mississippi wordmark from
 <a href="https://commons.wikimedia.org/wiki/File:University_of_Mississippi_Full_Logo.svg">Wikimedia Commons</a>;
-USM mark from the project poster; Python / Jupyter / NumPy / Matplotlib / scikit-learn / LaTeX from public logo sources;
-XGBoost / ROOT / Geant4 / HTCondor marks via project GitHub avatars or public CDN.
+USM mark from the project poster.
 </sub>
 
 </div>
